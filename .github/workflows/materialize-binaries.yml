@@ -1,0 +1,24 @@
+name: Materialize binary artifacts
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Decode binaries
+        run: bash scripts/materialize_binaries.sh
+      - name: Commit and push binaries
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add charts/*.png results/pod/telemetry/gpu_metrics.jsonl.gz
+          if git diff --cached --quiet; then
+            echo "No binary changes to commit"
+            exit 0
+          fi
+          git commit -m "Add chart PNGs and compressed GPU metrics log"
+          git push
