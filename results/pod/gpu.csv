@@ -1,0 +1,2 @@
+name, memory.total [MiB], driver_version, pci.bus_id, power.min_limit [W], power.max_limit [W], power.limit [W]
+NVIDIA GeForce RTX 4090, 24564 MiB, 595.112.07, 00000000:81:00.0, 150.00 W, 450.00 W, 450.00 W

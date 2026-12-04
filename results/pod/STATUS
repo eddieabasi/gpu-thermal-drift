@@ -1,0 +1,103 @@
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+done forward_cool c1 2026-12-04T09:37:29Z
+phase cooldown_between_forward_cool_c1 2026-12-04T09:37:29Z
+cooldown_between_forward_cool_c1_done temp=31 2026-12-04T09:38:10Z
+phase forward_cool_c4 2026-12-04T09:38:10Z
+done forward_cool c4 2026-12-04T09:39:30Z
+phase cooldown_between_forward_cool_c4 2026-12-04T09:39:30Z
+cooldown_between_forward_cool_c4_done temp=30 2026-12-04T09:40:10Z
+phase forward_cool_c16 2026-12-04T09:40:10Z
+done forward_cool c16 2026-12-04T09:41:10Z
+phase cooldown_between_forward_cool_c16 2026-12-04T09:41:10Z
+cooldown_between_forward_cool_c16_done temp=31 2026-12-04T09:41:46Z
+phase forward_cool_c64 2026-12-04T09:41:46Z
+done forward_cool c64 2026-12-04T09:42:37Z
+phase all_done 2026-12-04T09:42:37Z
+ALL_DONE 2026-12-04T09:42:37Z
