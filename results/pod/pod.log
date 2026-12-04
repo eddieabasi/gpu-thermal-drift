@@ -1,0 +1,223 @@
+STATUS: phase install
+STATUS: phase download_model
+[90mHint: The `hf-cli` skill is not installed. Run `hf skills add -g` to teach your AI agents how to use the `hf` CLI.[0m
+/opt/vllm/lib/python3.11/site-packages/huggingface_hub/cli/download.py:160: UserWarning: Ignoring `--exclude` since filenames have been explicitly set.
+  warnings.warn("Ignoring `--exclude` since filenames have been explicitly set.")
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[1m[31mError: File not found in model 'Qwen/Qwen2.5-7B-Instruct'.
+URL: https://huggingface.co/Qwen/Qwen2.5-7B-Instruct/resolve/main/original/%2A[0m
+[90mHint: set HF_DEBUG=1 as environment variable for full traceback.[0m
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 14 files:  14%|█▍        | 2/14 [00:00<00:00, 19.17it/s]Fetching 14 files:  64%|██████▍   | 9/14 [00:00<00:00, 37.45it/s]Fetching 14 files:  93%|█████████▎| 13/14 [00:06<00:00,  1.52it/s]Fetching 14 files: 100%|██████████| 14/14 [00:07<00:00,  1.97it/s]
+STATUS: installed+downloaded
+STATUS: phase telemetry_start
+STATUS: phase server_start
+STATUS: server_up
+STATUS: phase cooldown_post_load
+cooldown post_load temp=30 target=none elapsed=0s
+cooldown post_load temp=30 target=none elapsed=5s
+cooldown post_load temp=30 target=none elapsed=10s
+cooldown post_load temp=29 target=none elapsed=15s
+cooldown post_load temp=28 target=none elapsed=20s
+cooldown post_load temp=28 target=none elapsed=25s
+cooldown post_load temp=28 target=none elapsed=30s
+cooldown post_load temp=27 target=none elapsed=35s
+cooldown post_load temp=27 target=none elapsed=40s
+cooldown post_load temp=27 target=none elapsed=45s
+cooldown post_load temp=27 target=none elapsed=50s
+cooldown post_load temp=27 target=none elapsed=55s
+cooldown post_load temp=27 target=none elapsed=60s
+cooldown post_load temp=27 target=none elapsed=65s
+cooldown post_load temp=27 target=none elapsed=70s
+cooldown post_load temp=27 target=none elapsed=75s
+cooldown post_load temp=27 target=none elapsed=80s
+cooldown post_load temp=27 target=none elapsed=85s
+cooldown post_load temp=27 target=none elapsed=90s
+cooldown post_load temp=27 target=none elapsed=96s
+cooldown post_load temp=27 target=none elapsed=101s
+cooldown post_load temp=27 target=none elapsed=106s
+cooldown post_load temp=27 target=none elapsed=111s
+cooldown post_load temp=27 target=none elapsed=116s
+cooldown post_load temp=27 target=none elapsed=121s
+cooldown post_load temp=27 target=none elapsed=126s
+cooldown post_load temp=27 target=none elapsed=131s
+cooldown post_load temp=27 target=none elapsed=136s
+cooldown post_load temp=27 target=none elapsed=141s
+cooldown post_load temp=27 target=none elapsed=146s
+cooldown post_load temp=27 target=none elapsed=151s
+cooldown post_load temp=27 target=none elapsed=156s
+cooldown post_load temp=27 target=none elapsed=161s
+cooldown post_load temp=27 target=none elapsed=166s
+cooldown post_load temp=27 target=none elapsed=171s
+cooldown post_load temp=26 target=none elapsed=176s
+cooldown post_load temp=26 target=none elapsed=181s
+cooldown post_load temp=26 target=none elapsed=186s
+cooldown post_load temp=26 target=none elapsed=191s
+cooldown post_load temp=26 target=none elapsed=196s
+cooldown post_load temp=26 target=none elapsed=201s
+cooldown post_load temp=26 target=none elapsed=206s
+cooldown post_load temp=26 target=none elapsed=212s
+cooldown post_load temp=26 target=none elapsed=217s
+cooldown post_load temp=26 target=none elapsed=222s
+cooldown post_load temp=26 target=none elapsed=227s
+cooldown post_load temp=26 target=none elapsed=232s
+cooldown post_load temp=27 target=none elapsed=237s
+cooldown post_load temp=26 target=none elapsed=242s
+cooldown post_load temp=26 target=none elapsed=247s
+cooldown post_load temp=26 target=none elapsed=252s
+cooldown post_load temp=26 target=none elapsed=257s
+cooldown post_load temp=26 target=none elapsed=262s
+cooldown post_load temp=26 target=none elapsed=267s
+cooldown post_load temp=26 target=none elapsed=272s
+cooldown post_load temp=26 target=none elapsed=277s
+cooldown post_load temp=26 target=none elapsed=282s
+cooldown post_load temp=26 target=none elapsed=287s
+cooldown post_load temp=26 target=none elapsed=292s
+cooldown post_load temp=26 target=none elapsed=297s
+STATUS: cooldown_post_load_done temp=26
+STATUS: phase idle_baseline
+STATUS: idle_temp=26 cool_target=31
+STATUS: phase sustained_c16
+STATUS: phase sustained_c16_chunk1
+STATUS: done sustained chunk 1
+STATUS: phase sustained_c16_chunk2
+STATUS: done sustained chunk 2
+STATUS: phase sustained_c16_chunk3
+STATUS: done sustained chunk 3
+STATUS: phase sustained_c16_chunk4
+STATUS: done sustained chunk 4
+STATUS: phase sustained_c16_chunk5
+STATUS: done sustained chunk 5
+STATUS: phase sustained_c16_chunk6
+STATUS: done sustained chunk 6
+STATUS: phase sustained_c16_chunk7
+STATUS: done sustained chunk 7
+STATUS: phase sustained_c16_chunk8
+STATUS: done sustained chunk 8
+STATUS: phase sustained_c16_chunk9
+STATUS: done sustained chunk 9
+STATUS: phase sustained_c16_chunk10
+STATUS: done sustained chunk 10
+STATUS: phase sustained_c16_chunk11
+STATUS: done sustained chunk 11
+STATUS: phase sustained_c16_chunk12
+STATUS: done sustained chunk 12
+STATUS: phase sustained_c16_chunk13
+STATUS: done sustained chunk 13
+STATUS: phase sustained_c16_chunk14
+STATUS: done sustained chunk 14
+STATUS: phase sustained_c16_chunk15
+STATUS: done sustained chunk 15
+STATUS: phase sustained_c16_chunk16
+STATUS: done sustained chunk 16
+STATUS: phase sustained_c16_chunk17
+STATUS: done sustained chunk 17
+STATUS: phase sustained_c16_chunk18
+STATUS: done sustained chunk 18
+STATUS: phase sustained_c16_chunk19
+STATUS: done sustained chunk 19
+STATUS: phase sustained_c16_chunk20
+STATUS: done sustained chunk 20
+STATUS: phase sustained_c16_chunk21
+STATUS: done sustained chunk 21
+STATUS: phase sustained_c16_chunk22
+STATUS: done sustained chunk 22
+STATUS: phase sustained_c16_chunk23
+STATUS: done sustained chunk 23
+STATUS: phase sustained_c16_chunk24
+STATUS: done sustained chunk 24
+STATUS: phase sustained_c16_chunk25
+STATUS: done sustained chunk 25
+STATUS: phase sustained_c16_chunk26
+STATUS: done sustained chunk 26
+STATUS: done sustained
+STATUS: phase cooldown_after_sustained
+cooldown after_sustained temp=47 target=31 elapsed=0s
+cooldown after_sustained temp=39 target=31 elapsed=5s
+cooldown after_sustained temp=37 target=31 elapsed=10s
+cooldown after_sustained temp=36 target=31 elapsed=15s
+cooldown after_sustained temp=34 target=31 elapsed=20s
+cooldown after_sustained temp=33 target=31 elapsed=25s
+cooldown after_sustained temp=32 target=31 elapsed=30s
+cooldown after_sustained temp=31 target=31 elapsed=35s
+STATUS: cooldown_after_sustained_done temp=31
+STATUS: phase forward_nocool_c1
+STATUS: done forward_nocool c1
+STATUS: phase forward_nocool_c4
+STATUS: done forward_nocool c4
+STATUS: phase forward_nocool_c16
+STATUS: done forward_nocool c16
+STATUS: phase forward_nocool_c64
+STATUS: done forward_nocool c64
+STATUS: phase cooldown_after_forward_nocool
+cooldown after_forward_nocool temp=51 target=31 elapsed=0s
+cooldown after_forward_nocool temp=41 target=31 elapsed=5s
+cooldown after_forward_nocool temp=39 target=31 elapsed=10s
+cooldown after_forward_nocool temp=38 target=31 elapsed=15s
+cooldown after_forward_nocool temp=35 target=31 elapsed=20s
+cooldown after_forward_nocool temp=34 target=31 elapsed=26s
+cooldown after_forward_nocool temp=33 target=31 elapsed=31s
+cooldown after_forward_nocool temp=32 target=31 elapsed=36s
+cooldown after_forward_nocool temp=31 target=31 elapsed=41s
+STATUS: cooldown_after_forward_nocool_done temp=31
+STATUS: phase reverse_nocool_c64
+STATUS: done reverse_nocool c64
+STATUS: phase reverse_nocool_c16
+STATUS: done reverse_nocool c16
+STATUS: phase reverse_nocool_c4
+STATUS: done reverse_nocool c4
+STATUS: phase reverse_nocool_c1
+STATUS: done reverse_nocool c1
+STATUS: phase cooldown_after_reverse_nocool
+cooldown after_reverse_nocool temp=44 target=31 elapsed=0s
+cooldown after_reverse_nocool temp=40 target=31 elapsed=5s
+cooldown after_reverse_nocool temp=38 target=31 elapsed=10s
+cooldown after_reverse_nocool temp=37 target=31 elapsed=15s
+cooldown after_reverse_nocool temp=35 target=31 elapsed=20s
+cooldown after_reverse_nocool temp=34 target=31 elapsed=25s
+cooldown after_reverse_nocool temp=33 target=31 elapsed=30s
+cooldown after_reverse_nocool temp=32 target=31 elapsed=35s
+cooldown after_reverse_nocool temp=31 target=31 elapsed=40s
+STATUS: cooldown_after_reverse_nocool_done temp=31
+STATUS: phase forward_cool_c1
+STATUS: done forward_cool c1
+STATUS: phase cooldown_between_forward_cool_c1
+cooldown between_forward_cool_c1 temp=44 target=31 elapsed=0s
+cooldown between_forward_cool_c1 temp=40 target=31 elapsed=6s
+cooldown between_forward_cool_c1 temp=38 target=31 elapsed=11s
+cooldown between_forward_cool_c1 temp=37 target=31 elapsed=16s
+cooldown between_forward_cool_c1 temp=35 target=31 elapsed=21s
+cooldown between_forward_cool_c1 temp=34 target=31 elapsed=26s
+cooldown between_forward_cool_c1 temp=33 target=31 elapsed=31s
+cooldown between_forward_cool_c1 temp=32 target=31 elapsed=36s
+cooldown between_forward_cool_c1 temp=31 target=31 elapsed=41s
+STATUS: cooldown_between_forward_cool_c1_done temp=31
+STATUS: phase forward_cool_c4
+STATUS: done forward_cool c4
+STATUS: phase cooldown_between_forward_cool_c4
+cooldown between_forward_cool_c4 temp=41 target=31 elapsed=0s
+cooldown between_forward_cool_c4 temp=38 target=31 elapsed=5s
+cooldown between_forward_cool_c4 temp=36 target=31 elapsed=10s
+cooldown between_forward_cool_c4 temp=35 target=31 elapsed=15s
+cooldown between_forward_cool_c4 temp=33 target=31 elapsed=20s
+cooldown between_forward_cool_c4 temp=32 target=31 elapsed=25s
+cooldown between_forward_cool_c4 temp=32 target=31 elapsed=30s
+cooldown between_forward_cool_c4 temp=32 target=31 elapsed=35s
+cooldown between_forward_cool_c4 temp=30 target=31 elapsed=40s
+STATUS: cooldown_between_forward_cool_c4_done temp=30
+STATUS: phase forward_cool_c16
+STATUS: done forward_cool c16
+STATUS: phase cooldown_between_forward_cool_c16
+cooldown between_forward_cool_c16 temp=46 target=31 elapsed=0s
+cooldown between_forward_cool_c16 temp=38 target=31 elapsed=5s
+cooldown between_forward_cool_c16 temp=37 target=31 elapsed=10s
+cooldown between_forward_cool_c16 temp=36 target=31 elapsed=15s
+cooldown between_forward_cool_c16 temp=34 target=31 elapsed=21s
+cooldown between_forward_cool_c16 temp=33 target=31 elapsed=26s
+cooldown between_forward_cool_c16 temp=32 target=31 elapsed=31s
+cooldown between_forward_cool_c16 temp=31 target=31 elapsed=36s
+STATUS: cooldown_between_forward_cool_c16_done temp=31
+STATUS: phase forward_cool_c64
+STATUS: done forward_cool c64
+STATUS: phase all_done
+STATUS: ALL_DONE

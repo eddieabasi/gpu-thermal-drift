@@ -1,0 +1,256 @@
+{
+  "source": "RunPod GraphQL https://api.runpod.io/graphql (gpuTypes + lowestPrice gpuCount=1, queried separately with secureCloud true/false). rest.runpod.io was unreachable from this box (SSL EOF), same as the prior experiment.",
+  "zone_note": "queried_at timestamps are Africa/Lagos (WAT, UTC+1), the box-local zone.",
+  "snapshots": [
+    {
+      "queried_at_wat": "2026-12-04T09:43:12+01:00",
+      "rows": [
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 3090",
+          "cloudType": "COMMUNITY",
+          "displayName": "RTX 3090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.22,
+          "lowest_uninterruptable_usd_hr": 0.22,
+          "stockStatus": "Low",
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 3090",
+          "cloudType": "SECURE",
+          "displayName": "RTX 3090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.5,
+          "lowest_uninterruptable_usd_hr": 0.5,
+          "stockStatus": "Low",
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 3090 Ti",
+          "cloudType": "COMMUNITY",
+          "displayName": "RTX 3090 Ti",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.27,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 3090 Ti",
+          "cloudType": "SECURE",
+          "displayName": "RTX 3090 Ti",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.46,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 4090",
+          "cloudType": "COMMUNITY",
+          "displayName": "RTX 4090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.34,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 4090",
+          "cloudType": "SECURE",
+          "displayName": "RTX 4090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.89,
+          "lowest_uninterruptable_usd_hr": 0.89,
+          "stockStatus": "Low",
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 5090",
+          "cloudType": "COMMUNITY",
+          "displayName": "RTX 5090",
+          "memoryInGb": 32,
+          "list_price_usd_hr": 0.69,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 5090",
+          "cloudType": "SECURE",
+          "displayName": "RTX 5090",
+          "memoryInGb": 32,
+          "list_price_usd_hr": 1.39,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA A100-SXM4-80GB",
+          "cloudType": "COMMUNITY",
+          "displayName": "A100 SXM",
+          "memoryInGb": 80,
+          "list_price_usd_hr": 1.39,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA A100-SXM4-80GB",
+          "cloudType": "SECURE",
+          "displayName": "A100 SXM",
+          "memoryInGb": 80,
+          "list_price_usd_hr": 2.19,
+          "lowest_uninterruptable_usd_hr": 2.19,
+          "stockStatus": "High",
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA A100 80GB PCIe",
+          "cloudType": "COMMUNITY",
+          "displayName": "A100 PCIe",
+          "memoryInGb": 80,
+          "list_price_usd_hr": 1.19,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA A100 80GB PCIe",
+          "cloudType": "SECURE",
+          "displayName": "A100 PCIe",
+          "memoryInGb": 80,
+          "list_price_usd_hr": 2.09,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA L40S",
+          "cloudType": "COMMUNITY",
+          "displayName": "L40S",
+          "memoryInGb": 48,
+          "list_price_usd_hr": 0.79,
+          "lowest_uninterruptable_usd_hr": 0.79,
+          "stockStatus": "Low",
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA L40S",
+          "cloudType": "SECURE",
+          "displayName": "L40S",
+          "memoryInGb": 48,
+          "list_price_usd_hr": 1.09,
+          "lowest_uninterruptable_usd_hr": 1.09,
+          "stockStatus": "Low",
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA A40",
+          "cloudType": "COMMUNITY",
+          "displayName": "A40",
+          "memoryInGb": 48,
+          "list_price_usd_hr": 0.35,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null,
+          "availableGpuCounts": null
+        },
+        {
+          "gpuTypeId": "NVIDIA A40",
+          "cloudType": "SECURE",
+          "displayName": "A40",
+          "memoryInGb": 48,
+          "list_price_usd_hr": 0.59,
+          "lowest_uninterruptable_usd_hr": 0.59,
+          "stockStatus": "Medium",
+          "availableGpuCounts": null
+        }
+      ],
+      "pods_running": [],
+      "current_spend_per_hr": 0
+    },
+    {
+      "queried_at_wat": "2026-12-04T09:46:59+01:00",
+      "rows": [
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 3090",
+          "cloudType": "COMMUNITY",
+          "displayName": "RTX 3090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.22,
+          "lowest_uninterruptable_usd_hr": 0.22,
+          "stockStatus": "Low"
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 3090",
+          "cloudType": "SECURE",
+          "displayName": "RTX 3090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.5,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 4090",
+          "cloudType": "COMMUNITY",
+          "displayName": "RTX 4090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.34,
+          "lowest_uninterruptable_usd_hr": 0.34,
+          "stockStatus": "Low"
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 4090",
+          "cloudType": "SECURE",
+          "displayName": "RTX 4090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.89,
+          "lowest_uninterruptable_usd_hr": 0.89,
+          "stockStatus": "Low"
+        }
+      ],
+      "note": "Stock moved in ~4 minutes: 3090 Secure went from Low to none; 4090 Community went from none to Low. List prices were unchanged."
+    },
+    {
+      "queried_at_wat": "2026-12-04T09:57:25",
+      "rows": [
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 3090",
+          "cloudType": "COMMUNITY",
+          "displayName": "RTX 3090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.22,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 3090",
+          "cloudType": "SECURE",
+          "displayName": "RTX 3090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.5,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 4090",
+          "cloudType": "COMMUNITY",
+          "displayName": "RTX 4090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.34,
+          "lowest_uninterruptable_usd_hr": null,
+          "stockStatus": null
+        },
+        {
+          "gpuTypeId": "NVIDIA GeForce RTX 4090",
+          "cloudType": "SECURE",
+          "displayName": "RTX 4090",
+          "memoryInGb": 24,
+          "list_price_usd_hr": 0.89,
+          "lowest_uninterruptable_usd_hr": 0.89,
+          "stockStatus": "Low"
+        }
+      ]
+    }
+  ]
+}
