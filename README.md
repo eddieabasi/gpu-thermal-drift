@@ -12,6 +12,8 @@ This experiment reuses the earlier protocol (Qwen2.5-7B-Instruct, `vllm bench se
 
 The 1-second Prometheus scrape log (`results/pod/telemetry/gpu_metrics.jsonl`) is stored as `gpu_metrics.jsonl.gz` (8.3 MB) because the uncompressed file is 104 MB, over GitHub's 100 MB file limit. Decompress with `gunzip -k results/pod/telemetry/gpu_metrics.jsonl.gz`. The rectangular 1-second nvidia-smi table is in `results/pod/telemetry/gpu_metrics.csv`.
 
+Chart PNGs and that gzip log are also stored as text-safe base64 under `artifacts/binaries/` (the GitHub file API used to publish this repo accepts text). Rebuild the binary files with `bash scripts/materialize_binaries.sh`, or run the **Materialize binary artifacts** workflow, which commits `charts/*.png` and `results/pod/telemetry/gpu_metrics.jsonl.gz`.
+
 ## Hypothesis
 
 Under sustained load, a consumer GPU will heat, SM clocks will drop once thermal or power throttle reasons fire, and output tok/s will fall. A typical "no pause between concurrency levels" sweep will then carry leftover heat into later levels, so part of the concurrency curve may be thermal, not algorithmic. Cooling to near-idle between levels should reduce that carry-over. We will measure the size of the effect rather than assume it.
