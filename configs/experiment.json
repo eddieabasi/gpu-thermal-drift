@@ -1,0 +1,77 @@
+{
+  "spend_cap_usd": 3.0,
+  "safety_margin_usd": 0.5,
+  "fixed_overhead_minutes": 15,
+  "min_runtime_hours_for_gpu": 2.0,
+  "gpu_preference": [
+    {
+      "gpuTypeId": "NVIDIA GeForce RTX 3090",
+      "cloudType": "COMMUNITY"
+    },
+    {
+      "gpuTypeId": "NVIDIA GeForce RTX 3090",
+      "cloudType": "SECURE"
+    },
+    {
+      "gpuTypeId": "NVIDIA GeForce RTX 4090",
+      "cloudType": "COMMUNITY"
+    },
+    {
+      "gpuTypeId": "NVIDIA GeForce RTX 4090",
+      "cloudType": "SECURE"
+    }
+  ],
+  "do_not_auto_fallback": [
+    "NVIDIA A100-SXM4-80GB",
+    "NVIDIA A100 80GB PCIe",
+    "NVIDIA L40S",
+    "NVIDIA A40",
+    "NVIDIA H100 80GB HBM3"
+  ],
+  "image_preferred": "runpod/pytorch:2.8.0-py3.11-cuda12.8.1-cudnn-devel-ubuntu22.04",
+  "image_preferred_note": "PyTorch CUDA 12.8 base with a normal bash entrypoint so RunPod dockerArgs can run our script. Confirmed on Docker Hub 2026-12-04 (tag last pushed 2025-03-20). Official vllm/vllm-openai:v0.34.0 exists (CUDA 13.0, 9.35 GB compressed, entrypoint is 'vllm serve') but that entrypoint would likely swallow dockerArgs; also CUDA 13.0 drivers may be scarce on community 3090s.",
+  "container_disk_gb": 100,
+  "allowed_cuda_versions": [
+    "13.0",
+    "13.1",
+    "13.2",
+    "13.3",
+    "13.4"
+  ],
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "engine": "vllm",
+  "engine_rationale": "vLLM only: this study isolates GPU thermal hygiene, not an engine comparison. A second engine would duplicate server start and the full protocol and would force us to cut the thermal phases under the $3 cap.",
+  "vllm_version_pin": "0.34.0",
+  "vllm_version_fallback": "latest-compatible-if-pin-fails (record actual version)",
+  "dtype": "float16",
+  "dtype_rationale": "RTX 3090 (Ampere consumer) has poor BF16 tensor-core throughput. float16 is the right dtype on 3090 and stays consistent if we fall back to a 4090.",
+  "max_model_len": 4096,
+  "input_len": 512,
+  "output_len": 256,
+  "seed": 42,
+  "ignore_eos": true,
+  "client": "vllm bench serve --backend openai --endpoint /v1/completions, random dataset, request-rate inf",
+  "concurrencies": [
+    1,
+    4,
+    16,
+    64
+  ],
+  "prompts_per_concurrency": {
+    "1": 32,
+    "4": 64,
+    "16": 160,
+    "64": 320
+  },
+  "sustained_concurrency": 16,
+  "sustained_seconds": 900,
+  "idle_baseline_seconds": 90,
+  "cooldown_max_seconds": 480,
+  "cooldown_delta_c": 5,
+  "telemetry_interval_seconds": 1,
+  "pod_name": "gpu-thermal-drift",
+  "note_cap": "Hard total cap $3.00 including startup, image pull and idle. Watchdog, in-pod self-destruct and finally-block all terminate the pod. Usable budget = cap - safety_margin. Never auto-fallback to A100/L40S/H100: those cards are too expensive for the planned wall time and are less relevant to the 3090 thermal observation.",
+  "allowed_cuda_note": "vLLM 0.34.0 pip wheels are built for CUDA 13.0 (torch cu130), so hosts must support CUDA >=13.0 (same constraint as the earlier A100 run).",
+  "max_wall_hours": 4.0,
+  "prefix_caching": "DISABLED (--no-enable-prefix-caching): repeated seed-42 prompts across chunks/sweeps would otherwise hit the KV prefix cache and confound thermal effects."
+}
