@@ -1,0 +1,2914 @@
+[2026-12-04T09:57:24] auth ok; balance 13.2650101843 spend/hr 0 existing pods []
+[2026-12-04T09:57:25] live RTX 3090 COMMUNITY list=$0.22/hr lowestU=None stock=None
+[2026-12-04T09:57:25] live RTX 3090 SECURE list=$0.5/hr lowestU=None stock=None
+[2026-12-04T09:57:25] live RTX 4090 COMMUNITY list=$0.34/hr lowestU=None stock=None
+[2026-12-04T09:57:25] live RTX 4090 SECURE list=$0.89/hr lowestU=0.89 stock=Low
+[2026-12-04T09:57:25] candidate NVIDIA GeForce RTX 3090 COMMUNITY $0.22/hr -> max 11.36 h (budget $2.5)
+[2026-12-04T09:57:25] candidate NVIDIA GeForce RTX 3090 SECURE $0.5/hr -> max 5.00 h (budget $2.5)
+[2026-12-04T09:57:25] candidate NVIDIA GeForce RTX 4090 COMMUNITY $0.34/hr -> max 7.35 h (budget $2.5)
+[2026-12-04T09:57:25] candidate NVIDIA GeForce RTX 4090 SECURE $0.89/hr -> max 2.81 h (budget $2.5)
+[2026-12-04T09:57:25] trying deploy NVIDIA GeForce RTX 3090 COMMUNITY max_s 14400 cooldown 480
+[2026-12-04T09:57:25] deploy failed on NVIDIA GeForce RTX 3090 COMMUNITY GraphQL errors: [{'message': 'There are no longer any instances available with the requested specifications. Please refresh and try again.', 'path': ['podFindAndDeployOnDemand'], 'extensions': {'code': 'SUPPLY_CONSTRAINT', 'userId': 'user_3
+[2026-12-04T09:57:25] trying deploy NVIDIA GeForce RTX 3090 SECURE max_s 14400 cooldown 480
+[2026-12-04T09:57:25] deploy failed on NVIDIA GeForce RTX 3090 SECURE GraphQL errors: [{'message': 'There are no longer any instances available with the requested specifications. Please refresh and try again.', 'path': ['podFindAndDeployOnDemand'], 'extensions': {'code': 'SUPPLY_CONSTRAINT', 'userId': 'user_3
+[2026-12-04T09:57:25] trying deploy NVIDIA GeForce RTX 4090 COMMUNITY max_s 14400 cooldown 480
+[2026-12-04T09:57:26] deploy failed on NVIDIA GeForce RTX 4090 COMMUNITY GraphQL errors: [{'message': 'There are no longer any instances available with the requested specifications. Please refresh and try again.', 'path': ['podFindAndDeployOnDemand'], 'extensions': {'code': 'SUPPLY_CONSTRAINT', 'userId': 'user_3
+[2026-12-04T09:57:26] trying deploy NVIDIA GeForce RTX 4090 SECURE max_s 10112 cooldown 300
+[2026-12-04T09:57:26] created pod b0ypimopi1w1kq gpu NVIDIA GeForce RTX 4090 SECURE rate 0.89 max_s 10112
+[2026-12-04T09:57:57] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+
+[2026-12-04T09:57:57] pod.log tail: ['Fetching 14 files:  14%|â–ˆâ–�        | 2/14 [00:00<00:00, 19.17it/s]', 'Fetching 14 files:  64%|â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–�   | 9/14 [00:00<00:00, 37.45it/s]']
+[2026-12-04T09:58:27] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+
+[2026-12-04T09:58:27] pod.log tail: ['STATUS: phase telemetry_start', 'STATUS: phase server_start']
+[2026-12-04T09:58:58] pod.log tail: ['STATUS: phase telemetry_start', 'STATUS: phase server_start']
+[2026-12-04T09:59:28] pod.log tail: ['STATUS: phase telemetry_start', 'STATUS: phase server_start']
+[2026-12-04T09:59:58] pod.log tail: ['STATUS: phase telemetry_start', 'STATUS: phase server_start']
+[2026-12-04T10:00:29] pod.log tail: ['STATUS: phase telemetry_start', 'STATUS: phase server_start']
+[2026-12-04T10:00:59] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+
+[2026-12-04T10:00:59] pod.log tail: ['cooldown post_load temp=28 target=none elapsed=20s', 'cooldown post_load temp=28 target=none elapsed=25s']
+[2026-12-04T10:01:29] pod.log tail: ['cooldown post_load temp=27 target=none elapsed=55s', 'cooldown post_load temp=27 target=none elapsed=60s']
+[2026-12-04T10:02:00] pod.log tail: ['cooldown post_load temp=27 target=none elapsed=85s', 'cooldown post_load temp=27 target=none elapsed=90s']
+[2026-12-04T10:02:30] pod.log tail: ['cooldown post_load temp=27 target=none elapsed=116s', 'cooldown post_load temp=27 target=none elapsed=121s']
+[2026-12-04T10:03:01] pod.log tail: ['cooldown post_load temp=27 target=none elapsed=146s', 'cooldown post_load temp=27 target=none elapsed=151s']
+[2026-12-04T10:03:31] pod.log tail: ['cooldown post_load temp=26 target=none elapsed=176s', 'cooldown post_load temp=26 target=none elapsed=181s']
+[2026-12-04T10:04:01] pod.log tail: ['cooldown post_load temp=26 target=none elapsed=206s', 'cooldown post_load temp=26 target=none elapsed=212s']
+[2026-12-04T10:04:32] pod.log tail: ['cooldown post_load temp=27 target=none elapsed=237s', 'cooldown post_load temp=26 target=none elapsed=242s']
+[2026-12-04T10:05:02] pod.log tail: ['cooldown post_load temp=26 target=none elapsed=267s', 'cooldown post_load temp=26 target=none elapsed=272s']
+[2026-12-04T10:05:39] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+
+[2026-12-04T10:05:40] pod.log tail: ['STATUS: cooldown_post_load_done temp=26', 'STATUS: phase idle_baseline']
+[2026-12-04T10:06:10] pod.log tail: ['STATUS: cooldown_post_load_done temp=26', 'STATUS: phase idle_baseline']
+[2026-12-04T10:06:40] pod.log tail: ['STATUS: cooldown_post_load_done temp=26', 'STATUS: phase idle_baseline']
+[2026-12-04T10:07:11] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+
+[2026-12-04T10:07:11] pod.log tail: ['STATUS: phase sustained_c16', 'STATUS: phase sustained_c16_chunk1']
+[2026-12-04T10:07:41] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+
+[2026-12-04T10:07:41] pod.log tail: ['STATUS: done sustained chunk 1', 'STATUS: phase sustained_c16_chunk2']
+[2026-12-04T10:08:11] pod.log tail: ['STATUS: done sustained chunk 2', 'STATUS: phase sustained_c16_chunk3']
+[2026-12-04T10:08:42] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+
+[2026-12-04T10:08:42] pod.log tail: ['STATUS: done sustained chunk 2', 'STATUS: phase sustained_c16_chunk3']
+[2026-12-04T10:09:12] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+
+[2026-12-04T10:09:12] pod.log tail: ['STATUS: done sustained chunk 3', 'STATUS: phase sustained_c16_chunk4']
+[2026-12-04T10:09:42] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+
+[2026-12-04T10:09:43] pod.log tail: ['STATUS: done sustained chunk 4', 'STATUS: phase sustained_c16_chunk5']
+[2026-12-04T10:10:13] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+
+[2026-12-04T10:10:13] pod.log tail: ['STATUS: done sustained chunk 5', 'STATUS: phase sustained_c16_chunk6']
+[2026-12-04T10:10:43] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+
+[2026-12-04T10:10:43] pod.log tail: ['STATUS: done sustained chunk 6', 'STATUS: phase sustained_c16_chunk7']
+[2026-12-04T10:11:14] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+
+[2026-12-04T10:11:14] pod.log tail: ['STATUS: done sustained chunk 7', 'STATUS: phase sustained_c16_chunk8']
+[2026-12-04T10:11:44] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+
+[2026-12-04T10:11:44] pod.log tail: ['STATUS: done sustained chunk 8', 'STATUS: phase sustained_c16_chunk9']
+[2026-12-04T10:12:14] pod.log tail: ['STATUS: done sustained chunk 8', 'STATUS: phase sustained_c16_chunk9']
+[2026-12-04T10:12:45] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+
+[2026-12-04T10:12:45] pod.log tail: ['STATUS: done sustained chunk 9', 'STATUS: phase sustained_c16_chunk10']
+[2026-12-04T10:13:15] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+
+[2026-12-04T10:13:15] pod.log tail: ['STATUS: done sustained chunk 10', 'STATUS: phase sustained_c16_chunk11']
+[2026-12-04T10:13:45] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+
+[2026-12-04T10:13:46] pod.log tail: ['STATUS: done sustained chunk 11', 'STATUS: phase sustained_c16_chunk12']
+[2026-12-04T10:14:16] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+
+[2026-12-04T10:14:16] pod.log tail: ['STATUS: done sustained chunk 12', 'STATUS: phase sustained_c16_chunk13']
+[2026-12-04T10:14:46] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+
+[2026-12-04T10:14:46] pod.log tail: ['STATUS: done sustained chunk 13', 'STATUS: phase sustained_c16_chunk14']
+[2026-12-04T10:15:17] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+
+[2026-12-04T10:15:17] pod.log tail: ['STATUS: done sustained chunk 14', 'STATUS: phase sustained_c16_chunk15']
+[2026-12-04T10:15:47] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+
+[2026-12-04T10:15:47] pod.log tail: ['STATUS: done sustained chunk 15', 'STATUS: phase sustained_c16_chunk16']
+[2026-12-04T10:16:17] pod.log tail: ['STATUS: done sustained chunk 15', 'STATUS: phase sustained_c16_chunk16']
+[2026-12-04T10:16:48] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+
+[2026-12-04T10:16:48] pod.log tail: ['STATUS: done sustained chunk 16', 'STATUS: phase sustained_c16_chunk17']
+[2026-12-04T10:17:18] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+
+[2026-12-04T10:17:18] pod.log tail: ['STATUS: done sustained chunk 17', 'STATUS: phase sustained_c16_chunk18']
+[2026-12-04T10:17:48] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+
+[2026-12-04T10:17:49] pod.log tail: ['STATUS: done sustained chunk 18', 'STATUS: phase sustained_c16_chunk19']
+[2026-12-04T10:18:19] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+
+[2026-12-04T10:18:19] pod.log tail: ['STATUS: done sustained chunk 19', 'STATUS: phase sustained_c16_chunk20']
+[2026-12-04T10:18:49] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+
+[2026-12-04T10:18:49] pod.log tail: ['STATUS: done sustained chunk 20', 'STATUS: phase sustained_c16_chunk21']
+[2026-12-04T10:19:20] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+
+[2026-12-04T10:19:20] pod.log tail: ['STATUS: done sustained chunk 21', 'STATUS: phase sustained_c16_chunk22']
+[2026-12-04T10:19:50] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+
+[2026-12-04T10:19:50] pod.log tail: ['STATUS: done sustained chunk 22', 'STATUS: phase sustained_c16_chunk23']
+[2026-12-04T10:20:20] pod.log tail: ['STATUS: done sustained chunk 22', 'STATUS: phase sustained_c16_chunk23']
+[2026-12-04T10:20:51] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+
+[2026-12-04T10:20:51] pod.log tail: ['STATUS: done sustained chunk 23', 'STATUS: phase sustained_c16_chunk24']
+[2026-12-04T10:21:21] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+
+[2026-12-04T10:21:21] pod.log tail: ['STATUS: done sustained chunk 24', 'STATUS: phase sustained_c16_chunk25']
+[2026-12-04T10:21:51] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+
+[2026-12-04T10:21:52] pod.log tail: ['STATUS: done sustained chunk 25', 'STATUS: phase sustained_c16_chunk26']
+[2026-12-04T10:22:22] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+
+[2026-12-04T10:22:22] pod.log tail: ['cooldown after_sustained temp=39 target=31 elapsed=5s', 'cooldown after_sustained temp=37 target=31 elapsed=10s']
+[2026-12-04T10:22:52] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+
+[2026-12-04T10:22:52] pod.log tail: ['STATUS: cooldown_after_sustained_done temp=31', 'STATUS: phase forward_nocool_c1']
+[2026-12-04T10:23:23] pod.log tail: ['STATUS: cooldown_after_sustained_done temp=31', 'STATUS: phase forward_nocool_c1']
+[2026-12-04T10:23:53] pod.log tail: ['STATUS: cooldown_after_sustained_done temp=31', 'STATUS: phase forward_nocool_c1']
+[2026-12-04T10:24:23] pod.log tail: ['STATUS: cooldown_after_sustained_done temp=31', 'STATUS: phase forward_nocool_c1']
+[2026-12-04T10:24:54] pod.log tail: ['STATUS: cooldown_after_sustained_done temp=31', 'STATUS: phase forward_nocool_c1']
+[2026-12-04T10:25:24] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+
+[2026-12-04T10:25:24] pod.log tail: ['STATUS: done forward_nocool c1', 'STATUS: phase forward_nocool_c4']
+[2026-12-04T10:25:55] pod.log tail: ['STATUS: done forward_nocool c1', 'STATUS: phase forward_nocool_c4']
+[2026-12-04T10:26:25] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+
+[2026-12-04T10:26:25] pod.log tail: ['STATUS: done forward_nocool c4', 'STATUS: phase forward_nocool_c16']
+[2026-12-04T10:26:55] pod.log tail: ['STATUS: done forward_nocool c4', 'STATUS: phase forward_nocool_c16']
+[2026-12-04T10:27:25] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+
+[2026-12-04T10:27:26] pod.log tail: ['STATUS: done forward_nocool c16', 'STATUS: phase forward_nocool_c64']
+[2026-12-04T10:27:56] pod.log tail: ['STATUS: done forward_nocool c16', 'STATUS: phase forward_nocool_c64']
+[2026-12-04T10:28:26] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+
+[2026-12-04T10:28:26] pod.log tail: ['cooldown after_forward_nocool temp=41 target=31 elapsed=5s', 'cooldown after_forward_nocool temp=39 target=31 elapsed=10s']
+[2026-12-04T10:28:57] pod.log tail: ['STATUS: cooldown_after_forward_nocool_done temp=31', 'STATUS: phase reverse_nocool_c64']
+[2026-12-04T10:29:27] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+
+[2026-12-04T10:29:27] pod.log tail: ['STATUS: cooldown_after_forward_nocool_done temp=31', 'STATUS: phase reverse_nocool_c64']
+[2026-12-04T10:29:57] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+
+[2026-12-04T10:29:58] pod.log tail: ['STATUS: done reverse_nocool c64', 'STATUS: phase reverse_nocool_c16']
+[2026-12-04T10:30:28] pod.log tail: ['STATUS: done reverse_nocool c64', 'STATUS: phase reverse_nocool_c16']
+[2026-12-04T10:30:58] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+
+[2026-12-04T10:30:58] pod.log tail: ['STATUS: done reverse_nocool c16', 'STATUS: phase reverse_nocool_c4']
+[2026-12-04T10:31:29] pod.log tail: ['STATUS: done reverse_nocool c16', 'STATUS: phase reverse_nocool_c4']
+[2026-12-04T10:31:59] pod.log tail: ['STATUS: done reverse_nocool c16', 'STATUS: phase reverse_nocool_c4']
+[2026-12-04T10:32:29] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+
+[2026-12-04T10:32:29] pod.log tail: ['STATUS: done reverse_nocool c4', 'STATUS: phase reverse_nocool_c1']
+[2026-12-04T10:33:00] pod.log tail: ['STATUS: done reverse_nocool c4', 'STATUS: phase reverse_nocool_c1']
+[2026-12-04T10:33:30] pod.log tail: ['STATUS: done reverse_nocool c4', 'STATUS: phase reverse_nocool_c1']
+[2026-12-04T10:34:00] pod.log tail: ['STATUS: done reverse_nocool c4', 'STATUS: phase reverse_nocool_c1']
+[2026-12-04T10:34:31] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+
+[2026-12-04T10:34:31] pod.log tail: ['STATUS: phase cooldown_after_reverse_nocool', 'cooldown after_reverse_nocool temp=44 target=31 elapsed=0s']
+[2026-12-04T10:35:01] pod.log tail: ['cooldown after_reverse_nocool temp=34 target=31 elapsed=25s', 'cooldown after_reverse_nocool temp=33 target=31 elapsed=30s']
+[2026-12-04T10:35:31] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+
+[2026-12-04T10:35:32] pod.log tail: ['STATUS: cooldown_after_reverse_nocool_done temp=31', 'STATUS: phase forward_cool_c1']
+[2026-12-04T10:36:02] pod.log tail: ['STATUS: cooldown_after_reverse_nocool_done temp=31', 'STATUS: phase forward_cool_c1']
+[2026-12-04T10:36:32] pod.log tail: ['STATUS: cooldown_after_reverse_nocool_done temp=31', 'STATUS: phase forward_cool_c1']
+[2026-12-04T10:37:03] pod.log tail: ['STATUS: cooldown_after_reverse_nocool_done temp=31', 'STATUS: phase forward_cool_c1']
+[2026-12-04T10:37:33] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+done forward_cool c1 2026-12-04T09:37:29Z
+phase cooldown_between_forward_cool_c1 2026-12-04T09:37:29Z
+
+[2026-12-04T10:37:33] pod.log tail: ['STATUS: phase cooldown_between_forward_cool_c1', 'cooldown between_forward_cool_c1 temp=44 target=31 elapsed=0s']
+[2026-12-04T10:38:03] pod.log tail: ['cooldown between_forward_cool_c1 temp=34 target=31 elapsed=26s', 'cooldown between_forward_cool_c1 temp=33 target=31 elapsed=31s']
+[2026-12-04T10:38:34] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+done forward_cool c1 2026-12-04T09:37:29Z
+phase cooldown_between_forward_cool_c1 2026-12-04T09:37:29Z
+cooldown_between_forward_cool_c1_done temp=31 2026-12-04T09:38:10Z
+phase forward_cool_c4 2026-12-04T09:38:10Z
+
+[2026-12-04T10:38:34] pod.log tail: ['STATUS: cooldown_between_forward_cool_c1_done temp=31', 'STATUS: phase forward_cool_c4']
+[2026-12-04T10:39:04] pod.log tail: ['STATUS: cooldown_between_forward_cool_c1_done temp=31', 'STATUS: phase forward_cool_c4']
+[2026-12-04T10:39:34] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+done forward_cool c1 2026-12-04T09:37:29Z
+phase cooldown_between_forward_cool_c1 2026-12-04T09:37:29Z
+cooldown_between_forward_cool_c1_done temp=31 2026-12-04T09:38:10Z
+phase forward_cool_c4 2026-12-04T09:38:10Z
+done forward_cool c4 2026-12-04T09:39:30Z
+phase cooldown_between_forward_cool_c4 2026-12-04T09:39:30Z
+
+[2026-12-04T10:39:35] pod.log tail: ['cooldown between_forward_cool_c4 temp=41 target=31 elapsed=0s', 'cooldown between_forward_cool_c4 temp=38 target=31 elapsed=5s']
+[2026-12-04T10:40:05] pod.log tail: ['cooldown between_forward_cool_c4 temp=32 target=31 elapsed=25s', 'cooldown between_forward_cool_c4 temp=32 target=31 elapsed=30s']
+[2026-12-04T10:40:35] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+done forward_cool c1 2026-12-04T09:37:29Z
+phase cooldown_between_forward_cool_c1 2026-12-04T09:37:29Z
+cooldown_between_forward_cool_c1_done temp=31 2026-12-04T09:38:10Z
+phase forward_cool_c4 2026-12-04T09:38:10Z
+done forward_cool c4 2026-12-04T09:39:30Z
+phase cooldown_between_forward_cool_c4 2026-12-04T09:39:30Z
+cooldown_between_forward_cool_c4_done temp=30 2026-12-04T09:40:10Z
+phase forward_cool_c16 2026-12-04T09:40:10Z
+
+[2026-12-04T10:40:35] pod.log tail: ['STATUS: cooldown_between_forward_cool_c4_done temp=30', 'STATUS: phase forward_cool_c16']
+[2026-12-04T10:41:06] pod.log tail: ['STATUS: cooldown_between_forward_cool_c4_done temp=30', 'STATUS: phase forward_cool_c16']
+[2026-12-04T10:41:36] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+done forward_cool c1 2026-12-04T09:37:29Z
+phase cooldown_between_forward_cool_c1 2026-12-04T09:37:29Z
+cooldown_between_forward_cool_c1_done temp=31 2026-12-04T09:38:10Z
+phase forward_cool_c4 2026-12-04T09:38:10Z
+done forward_cool c4 2026-12-04T09:39:30Z
+phase cooldown_between_forward_cool_c4 2026-12-04T09:39:30Z
+cooldown_between_forward_cool_c4_done temp=30 2026-12-04T09:40:10Z
+phase forward_cool_c16 2026-12-04T09:40:10Z
+done forward_cool c16 2026-12-04T09:41:10Z
+phase cooldown_between_forward_cool_c16 2026-12-04T09:41:10Z
+
+[2026-12-04T10:41:36] pod.log tail: ['cooldown between_forward_cool_c16 temp=34 target=31 elapsed=21s', 'cooldown between_forward_cool_c16 temp=33 target=31 elapsed=26s']
+[2026-12-04T10:42:06] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+done forward_cool c1 2026-12-04T09:37:29Z
+phase cooldown_between_forward_cool_c1 2026-12-04T09:37:29Z
+cooldown_between_forward_cool_c1_done temp=31 2026-12-04T09:38:10Z
+phase forward_cool_c4 2026-12-04T09:38:10Z
+done forward_cool c4 2026-12-04T09:39:30Z
+phase cooldown_between_forward_cool_c4 2026-12-04T09:39:30Z
+cooldown_between_forward_cool_c4_done temp=30 2026-12-04T09:40:10Z
+phase forward_cool_c16 2026-12-04T09:40:10Z
+done forward_cool c16 2026-12-04T09:41:10Z
+phase cooldown_between_forward_cool_c16 2026-12-04T09:41:10Z
+cooldown_between_forward_cool_c16_done temp=31 2026-12-04T09:41:46Z
+phase forward_cool_c64 2026-12-04T09:41:46Z
+
+[2026-12-04T10:42:06] pod.log tail: ['STATUS: cooldown_between_forward_cool_c16_done temp=31', 'STATUS: phase forward_cool_c64']
+[2026-12-04T10:42:37] pod.log tail: ['STATUS: cooldown_between_forward_cool_c16_done temp=31', 'STATUS: phase forward_cool_c64']
+[2026-12-04T10:43:07] STATUS:
+start 2026-12-04T08:57:29Z
+phase install 2026-12-04T08:57:29Z
+phase download_model 2026-12-04T08:57:53Z
+installed+downloaded 2026-12-04T08:58:01Z
+phase telemetry_start 2026-12-04T08:58:01Z
+phase server_start 2026-12-04T08:58:03Z
+server_up 2026-12-04T09:00:29Z
+phase cooldown_post_load 2026-12-04T09:00:29Z
+cooldown_post_load_done temp=26 2026-12-04T09:05:31Z
+phase idle_baseline 2026-12-04T09:05:31Z
+idle_temp=26 cool_target=31 2026-12-04T09:07:01Z
+phase sustained_c16 2026-12-04T09:07:01Z
+phase sustained_c16_chunk1 2026-12-04T09:07:01Z
+done sustained chunk 1 2026-12-04T09:07:36Z
+phase sustained_c16_chunk2 2026-12-04T09:07:36Z
+done sustained chunk 2 2026-12-04T09:08:11Z
+phase sustained_c16_chunk3 2026-12-04T09:08:11Z
+done sustained chunk 3 2026-12-04T09:08:46Z
+phase sustained_c16_chunk4 2026-12-04T09:08:46Z
+done sustained chunk 4 2026-12-04T09:09:21Z
+phase sustained_c16_chunk5 2026-12-04T09:09:21Z
+done sustained chunk 5 2026-12-04T09:09:56Z
+phase sustained_c16_chunk6 2026-12-04T09:09:56Z
+done sustained chunk 6 2026-12-04T09:10:31Z
+phase sustained_c16_chunk7 2026-12-04T09:10:31Z
+done sustained chunk 7 2026-12-04T09:11:06Z
+phase sustained_c16_chunk8 2026-12-04T09:11:06Z
+done sustained chunk 8 2026-12-04T09:11:40Z
+phase sustained_c16_chunk9 2026-12-04T09:11:40Z
+done sustained chunk 9 2026-12-04T09:12:15Z
+phase sustained_c16_chunk10 2026-12-04T09:12:15Z
+done sustained chunk 10 2026-12-04T09:12:51Z
+phase sustained_c16_chunk11 2026-12-04T09:12:51Z
+done sustained chunk 11 2026-12-04T09:13:26Z
+phase sustained_c16_chunk12 2026-12-04T09:13:26Z
+done sustained chunk 12 2026-12-04T09:14:01Z
+phase sustained_c16_chunk13 2026-12-04T09:14:01Z
+done sustained chunk 13 2026-12-04T09:14:35Z
+phase sustained_c16_chunk14 2026-12-04T09:14:35Z
+done sustained chunk 14 2026-12-04T09:15:10Z
+phase sustained_c16_chunk15 2026-12-04T09:15:10Z
+done sustained chunk 15 2026-12-04T09:15:45Z
+phase sustained_c16_chunk16 2026-12-04T09:15:45Z
+done sustained chunk 16 2026-12-04T09:16:20Z
+phase sustained_c16_chunk17 2026-12-04T09:16:20Z
+done sustained chunk 17 2026-12-04T09:16:54Z
+phase sustained_c16_chunk18 2026-12-04T09:16:54Z
+done sustained chunk 18 2026-12-04T09:17:29Z
+phase sustained_c16_chunk19 2026-12-04T09:17:29Z
+done sustained chunk 19 2026-12-04T09:18:04Z
+phase sustained_c16_chunk20 2026-12-04T09:18:04Z
+done sustained chunk 20 2026-12-04T09:18:38Z
+phase sustained_c16_chunk21 2026-12-04T09:18:38Z
+done sustained chunk 21 2026-12-04T09:19:13Z
+phase sustained_c16_chunk22 2026-12-04T09:19:13Z
+done sustained chunk 22 2026-12-04T09:19:49Z
+phase sustained_c16_chunk23 2026-12-04T09:19:49Z
+done sustained chunk 23 2026-12-04T09:20:24Z
+phase sustained_c16_chunk24 2026-12-04T09:20:24Z
+done sustained chunk 24 2026-12-04T09:20:59Z
+phase sustained_c16_chunk25 2026-12-04T09:20:59Z
+done sustained chunk 25 2026-12-04T09:21:34Z
+phase sustained_c16_chunk26 2026-12-04T09:21:34Z
+done sustained chunk 26 2026-12-04T09:22:09Z
+done sustained 2026-12-04T09:22:09Z
+phase cooldown_after_sustained 2026-12-04T09:22:09Z
+cooldown_after_sustained_done temp=31 2026-12-04T09:22:44Z
+phase forward_nocool_c1 2026-12-04T09:22:44Z
+done forward_nocool c1 2026-12-04T09:25:05Z
+phase forward_nocool_c4 2026-12-04T09:25:05Z
+done forward_nocool c4 2026-12-04T09:26:24Z
+phase forward_nocool_c16 2026-12-04T09:26:24Z
+done forward_nocool c16 2026-12-04T09:27:25Z
+phase forward_nocool_c64 2026-12-04T09:27:25Z
+done forward_nocool c64 2026-12-04T09:28:16Z
+phase cooldown_after_forward_nocool 2026-12-04T09:28:16Z
+cooldown_after_forward_nocool_done temp=31 2026-12-04T09:28:57Z
+phase reverse_nocool_c64 2026-12-04T09:28:57Z
+done reverse_nocool c64 2026-12-04T09:29:48Z
+phase reverse_nocool_c16 2026-12-04T09:29:48Z
+done reverse_nocool c16 2026-12-04T09:30:48Z
+phase reverse_nocool_c4 2026-12-04T09:30:48Z
+done reverse_nocool c4 2026-12-04T09:32:07Z
+phase reverse_nocool_c1 2026-12-04T09:32:07Z
+done reverse_nocool c1 2026-12-04T09:34:28Z
+phase cooldown_after_reverse_nocool 2026-12-04T09:34:28Z
+cooldown_after_reverse_nocool_done temp=31 2026-12-04T09:35:08Z
+phase forward_cool_c1 2026-12-04T09:35:08Z
+done forward_cool c1 2026-12-04T09:37:29Z
+phase cooldown_between_forward_cool_c1 2026-12-04T09:37:29Z
+cooldown_between_forward_cool_c1_done temp=31 2026-12-04T09:38:10Z
+phase forward_cool_c4 2026-12-04T09:38:10Z
+done forward_cool c4 2026-12-04T09:39:30Z
+phase cooldown_between_forward_cool_c4 2026-12-04T09:39:30Z
+cooldown_between_forward_cool_c4_done temp=30 2026-12-04T09:40:10Z
+phase forward_cool_c16 2026-12-04T09:40:10Z
+done forward_cool c16 2026-12-04T09:41:10Z
+phase cooldown_between_forward_cool_c16 2026-12-04T09:41:10Z
+cooldown_between_forward_cool_c16_done temp=31 2026-12-04T09:41:46Z
+phase forward_cool_c64 2026-12-04T09:41:46Z
+done forward_cool c64 2026-12-04T09:42:37Z
+phase all_done 2026-12-04T09:42:37Z
+ALL_DONE 2026-12-04T09:42:37Z
+
+[2026-12-04T10:43:07] pod.log tail: ['STATUS: phase all_done', 'STATUS: ALL_DONE']
+[2026-12-04T10:43:07] fetched gpu.csv
+[2026-12-04T10:43:08] fetched nvidia_smi.txt
+[2026-12-04T10:43:08] fetched nvidia_smi_q.txt
+[2026-12-04T10:43:08] fetched PHASE
+[2026-12-04T10:43:08] fetched pod.log
+[2026-12-04T10:43:08] fetched server_vllm.log
+[2026-12-04T10:43:08] fetched STATUS
+[2026-12-04T10:43:08] fetched STOP_TELEMETRY
+[2026-12-04T10:43:09] fetched T_COOL_TARGET
+[2026-12-04T10:43:09] fetched T_IDLE
+[2026-12-04T10:43:09] fetched toolchain.txt
+[2026-12-04T10:43:09] fetched vllm_source.txt
+[2026-12-04T10:43:09] fetched vllm_version.txt
+[2026-12-04T10:43:09] fetched raw/forward_cool_c1.json
+[2026-12-04T10:43:09] fetched raw/forward_cool_c16.json
+[2026-12-04T10:43:10] fetched raw/forward_cool_c4.json
+[2026-12-04T10:43:10] fetched raw/forward_cool_c64.json
+[2026-12-04T10:43:10] fetched raw/forward_nocool_c1.json
+[2026-12-04T10:43:10] fetched raw/forward_nocool_c16.json
+[2026-12-04T10:43:10] fetched raw/forward_nocool_c4.json
+[2026-12-04T10:43:10] fetched raw/forward_nocool_c64.json
+[2026-12-04T10:43:10] fetched raw/reverse_nocool_c1.json
+[2026-12-04T10:43:10] fetched raw/reverse_nocool_c16.json
+[2026-12-04T10:43:10] fetched raw/reverse_nocool_c4.json
+[2026-12-04T10:43:11] fetched raw/reverse_nocool_c64.json
+[2026-12-04T10:43:11] fetched raw/sustained_c16_chunk1.json
+[2026-12-04T10:43:11] fetched raw/sustained_c16_chunk10.json
+[2026-12-04T10:43:11] fetched raw/sustained_c16_chunk11.json
+[2026-12-04T10:43:11] fetched raw/sustained_c16_chunk12.json
+[2026-12-04T10:43:11] fetched raw/sustained_c16_chunk13.json
+[2026-12-04T10:43:11] fetched raw/sustained_c16_chunk14.json
+[2026-12-04T10:43:11] fetched raw/sustained_c16_chunk15.json
+[2026-12-04T10:43:12] fetched raw/sustained_c16_chunk16.json
+[2026-12-04T10:43:12] fetched raw/sustained_c16_chunk17.json
+[2026-12-04T10:43:12] fetched raw/sustained_c16_chunk18.json
+[2026-12-04T10:43:12] fetched raw/sustained_c16_chunk19.json
+[2026-12-04T10:43:12] fetched raw/sustained_c16_chunk2.json
+[2026-12-04T10:43:12] fetched raw/sustained_c16_chunk20.json
+[2026-12-04T10:43:12] fetched raw/sustained_c16_chunk21.json
+[2026-12-04T10:43:12] fetched raw/sustained_c16_chunk22.json
+[2026-12-04T10:43:13] fetched raw/sustained_c16_chunk23.json
+[2026-12-04T10:43:13] fetched raw/sustained_c16_chunk24.json
+[2026-12-04T10:43:13] fetched raw/sustained_c16_chunk25.json
+[2026-12-04T10:43:13] fetched raw/sustained_c16_chunk26.json
+[2026-12-04T10:43:13] fetched raw/sustained_c16_chunk3.json
+[2026-12-04T10:43:13] fetched raw/sustained_c16_chunk4.json
+[2026-12-04T10:43:13] fetched raw/sustained_c16_chunk5.json
+[2026-12-04T10:43:14] fetched raw/sustained_c16_chunk6.json
+[2026-12-04T10:43:14] fetched raw/sustained_c16_chunk7.json
+[2026-12-04T10:43:14] fetched raw/sustained_c16_chunk8.json
+[2026-12-04T10:43:14] fetched raw/sustained_c16_chunk9.json
+[2026-12-04T10:43:15] fetched telemetry/gpu_metrics.csv
+[2026-12-04T10:43:16] fetched telemetry/gpu_metrics.jsonl
+[2026-12-04T10:43:16] fetched telemetry/logger.log
+[2026-12-04T10:43:16] fetched telemetry/nvidia_smi_fields.json
+[2026-12-04T10:43:17] fetched bench/forward_cool_c1.log
+[2026-12-04T10:43:17] fetched bench/forward_cool_c16.log
+[2026-12-04T10:43:17] fetched bench/forward_cool_c4.log
+[2026-12-04T10:43:17] fetched bench/forward_cool_c64.log
+[2026-12-04T10:43:17] fetched bench/forward_nocool_c1.log
+[2026-12-04T10:43:17] fetched bench/forward_nocool_c16.log
+[2026-12-04T10:43:17] fetched bench/forward_nocool_c4.log
+[2026-12-04T10:43:17] fetched bench/forward_nocool_c64.log
+[2026-12-04T10:43:17] fetched bench/reverse_nocool_c1.log
+[2026-12-04T10:43:18] fetched bench/reverse_nocool_c16.log
+[2026-12-04T10:43:18] fetched bench/reverse_nocool_c4.log
+[2026-12-04T10:43:18] fetched bench/reverse_nocool_c64.log
+[2026-12-04T10:43:18] fetched bench/sustained_c16_chunk1.log
+[2026-12-04T10:43:18] fetched bench/sustained_c16_chunk10.log
+[2026-12-04T10:43:18] fetched bench/sustained_c16_chunk11.log
+[2026-12-04T10:43:18] fetched bench/sustained_c16_chunk12.log
+[2026-12-04T10:43:19] fetched bench/sustained_c16_chunk13.log
+[2026-12-04T10:43:19] fetched bench/sustained_c16_chunk14.log
+[2026-12-04T10:43:19] fetched bench/sustained_c16_chunk15.log
+[2026-12-04T10:43:19] fetched bench/sustained_c16_chunk16.log
+[2026-12-04T10:43:19] fetched bench/sustained_c16_chunk17.log
+[2026-12-04T10:43:19] fetched bench/sustained_c16_chunk18.log
+[2026-12-04T10:43:19] fetched bench/sustained_c16_chunk19.log
+[2026-12-04T10:43:19] fetched bench/sustained_c16_chunk2.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk20.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk21.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk22.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk23.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk24.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk25.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk26.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk3.log
+[2026-12-04T10:43:20] fetched bench/sustained_c16_chunk4.log
+[2026-12-04T10:43:21] fetched bench/sustained_c16_chunk5.log
+[2026-12-04T10:43:21] fetched bench/sustained_c16_chunk6.log
+[2026-12-04T10:43:21] fetched bench/sustained_c16_chunk7.log
+[2026-12-04T10:43:21] fetched bench/sustained_c16_chunk8.log
+[2026-12-04T10:43:21] fetched bench/sustained_c16_chunk9.log
+[2026-12-04T10:43:21] fetched results
+[2026-12-04T10:43:22] TERMINATED b0ypimopi1w1kq reason: finally
+[2026-12-04T10:43:22] spend {'pod_id': 'b0ypimopi1w1kq', 'rate_usd_hr': 0.89, 'seconds': 2755, 'est_spend_usd': 0.681, 'cap_usd': 3.0}
+[2026-12-04T10:43:32] VERIFY pods on account: [] | from this run: []
